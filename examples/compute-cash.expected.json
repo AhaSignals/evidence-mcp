@@ -1,5 +1,5 @@
 {
-  "packageVersion": "0.2.4",
+  "packageVersion": "0.2.5",
   "question": "Do reviewed compute commitments establish cash payments or self-funding?",
   "cutoff": "2026-10-26T13:55:42.926410Z",
   "earlyCutoffRecords": 0,
@@ -39,7 +39,7 @@
       "period": "2026-01-01/2026-06-30"
     }
   ],
-  "packetSha256": "eb286f22da07e188c8c6fb663fed402f1df1876f7efe9b1bd445ffb0c6f5fb78",
+  "packetSha256": "5898cbf84aaa58025e388f5d2734729e436643af3bc6428c01902d174be3f844",
   "replayVerified": true,
   "externalAdoption": false
 }

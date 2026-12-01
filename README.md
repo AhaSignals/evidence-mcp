@@ -6,14 +6,14 @@ Check a financial claim's source, cutoff and cash arithmetic. The server runs lo
 
 ## Run
 
-Requires Node.js 22 or newer. Download the `.mcpb` file and `SHA256SUMS` from the [versioned GitHub Release](https://github.com/AhaSignals/evidence-mcp/releases/tag/v0.2.4). A compatible MCPB host can import the bundle. Host-specific installation and permissions still apply; directory listing does not install a server automatically.
+Requires Node.js 22 or newer. Download the `.mcpb` file and `SHA256SUMS` from the [versioned GitHub Release](https://github.com/AhaSignals/evidence-mcp/releases/tag/v0.2.5). A compatible MCPB host can import the bundle. Host-specific installation and permissions still apply; directory listing does not install a server automatically.
 
 Alternatively clone this repository and pin the release tag. No npm account or dependency installation is required:
 
 ```sh
 git clone https://github.com/AhaSignals/evidence-mcp.git
 cd evidence-mcp
-git checkout v0.2.3
+git checkout v0.2.5
 ```
 
 Then run:
@@ -93,3 +93,5 @@ Version 0.2.2 updates only the compute data pin to v1.1.0. The November prospect
 Version 0.2.3 includes operating evidence v0.1.1. Query INTU to follow two announced definitions into the first quarter and distinguish the subsequent sale agreement from quarter-end cash. October queries still return the original records.
 
 Version 0.2.4 adds two linked comparisons of Salesforce US list prices per user per month. The November 20 and 21 observations enter together at the November 21 review cutoff. Contract prices and the effect on cash collections remain unknown.
+
+Version 0.2.5 includes the November 25 global disclosure review. Dell reported operating cash flow for the whole company. Cash collected specifically on AI server sales remains unknown. Replay earlier packets with their original tagged version.

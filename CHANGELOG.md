@@ -1,3 +1,7 @@
+# 0.2.5 — 2026-12-01
+
+- Add the November 25 review of Dell’s October quarter, Alphabet’s Canadian-dollar financing and TSMC’s October property acquisition. The global evidence table links amounts to their source and review date. AI server cash collections remain unknown.
+
 # 0.2.4 — 2026-11-21
 
 Pins operating evidence v0.1.2. Two Salesforce employee add-on prices rose by $25 per user per month between US price-page observations. Both observations enter at the November 21 review. Earlier cutoffs replay the earlier evidence.

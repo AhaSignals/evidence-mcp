@@ -1,10 +1,10 @@
 {
   "scope": "41 selected issuers; frozen 12-issuer baseline plus prospective expansion; known source URLs only, not complete new-filing discovery.",
-  "lastCompletedAt": "2026-11-17T17:01:15.118257+00:00",
-  "expectedSources": 94,
-  "observed": 75,
+  "lastCompletedAt": "2026-11-22T15:30:17.351604+00:00",
+  "expectedSources": 97,
+  "observed": 76,
   "unavailable": 18,
-  "notAttempted": 1,
+  "notAttempted": 3,
   "status": "partial",
   "financialReview": "Original seed remains frozen; dated retained-source reviews are separate. Unreviewed byte changes are not financial updates.",
   "changedDocuments": [
@@ -63,6 +63,7 @@
     "oracle-investor-day-2026-oct29",
     "sk-q3-allocation-oct30",
     "lumentum-q1-fy2027-nov03",
+    "aaoi-equity-distribution-nov18",
     "tsmc-q2-sec"
   ],
   "unpinnedDocuments": [
@@ -77,6 +78,6 @@
     "adv-h1-2026-oct28"
   ],
   "retention": "Private retention declared by collector receipts; not independently certified.",
-  "lastReviewedAt": "2026-11-18T13:31:13.260032+00:00",
-  "reviewedSourceVersions": 82
+  "lastReviewedAt": "2026-11-25T14:16:29.053052+00:00",
+  "reviewedSourceVersions": 85
 }
