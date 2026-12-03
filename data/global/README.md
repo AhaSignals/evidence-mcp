@@ -25,7 +25,7 @@ Browser packets use this same task report and release ID. Choose the matching ki
 
 Obtain the manifest hash from a trusted release index and pin it independently. Check manifest.json and the listed files before running code. A hash stored only beside an untrusted file cannot authenticate it. The website uses the same workflow.mjs engine.
 
-    node workflow-cli.mjs query snapshot.json e368699fdd1b8459ae3d6e1671fcca8a385e95cfe6f2258e1049fd215e7b7681 2026-10-07T00:00:00Z evidence-packet.json innolight
+    node workflow-cli.mjs query snapshot.json 18c154cd629586f775484f7b5801a1b861a6afe6d7677cc5991cdad42dd403ba 2026-10-07T00:00:00Z evidence-packet.json innolight
     node workflow-cli.mjs replay evidence-packet.json EXPECTED_PACKET_SHA256
 
 The query command prints the packet hash. Retain it separately. Replaying checks the entire packet (including request), the captured input and nested receipts, then recalculates and compares the answer. It never reopens an input after checking it. This binds this workflow's consumption, not arbitrary downstream agents or external calculations.

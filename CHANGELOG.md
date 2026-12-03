@@ -1,3 +1,7 @@
+# 0.2.6 — 2026-12-03
+
+- Pin ten source-linked Marvell and Credo annotations. Credo’s quarterly operating cash reconciles the October half-year and the August quarter. The remaining evidence modules keep their prior pins.
+
 # 0.2.5 — 2026-12-01
 
 - Add the November 25 review of Dell’s October quarter, Alphabet’s Canadian-dollar financing and TSMC’s October property acquisition. The global evidence table links amounts to their source and review date. AI server cash collections remain unknown.
