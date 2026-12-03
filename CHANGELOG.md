@@ -1,5 +1,10 @@
 # 0.2.6 — 2026-12-03
 
+## 0.2.7 — 2026-12-03
+
+Pin operating evidence v0.1.3 with Salesforce quarterly usage and the consolidated cash reconciliation. Prior tags retain their original inputs.
+
+
 - Pin ten source-linked Marvell and Credo annotations. Credo’s quarterly operating cash reconciles the October half-year and the August quarter. The remaining evidence modules keep their prior pins.
 
 # 0.2.5 — 2026-12-01

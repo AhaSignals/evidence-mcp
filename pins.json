@@ -1,9 +1,9 @@
 {
-  "version": "0.2.6",
-  "coverageAsOf": "2026-12-02T23:54:07.267628+00:00",
+  "version": "0.2.7",
+  "coverageAsOf": "2026-12-03T13:13:34.828924+00:00",
   "globalRelease": "f3d8ce794f25c01bc743e802a7511bb17b42485d66f1ce768e56b14799a8d9ef",
   "cashRelease": "2acd8b80b7b298610fe140dc398586e6e87b1dd75c5f3e390826b9d7c1c1e2bb",
-  "operatingRelease": "0.1.2",
+  "operatingRelease": "0.1.3",
   "files": {
     "data/cash/EVALUATION.md": "6c415fb6c41cce5485ca7faa8319f76817f3e9e06667baa4cc26f9309ec07ad6",
     "data/cash/LICENSE.txt": "1f68e8f6315e150c5d6d72b19860f674e78e4dc3748e572b2de3f8a7017564ab",
@@ -45,19 +45,19 @@
     "data/maintenance.json": "c60cf713e3a5fd3df2ad273a545d4d1d1bf4d5fcc188cc7e11cdd9430345d015",
     "data/operating/CODE-LICENSE.txt": "c332666f47732a1be1d9fd74f010fd89cb7a0db30ce852be008d4397d96f03b5",
     "data/operating/LICENSE.txt": "001dda2c9f1571c9e971fd66ed5e381926a8b58f6b5eae2db284881799cceab0",
-    "data/operating/README.md": "344a8271582cb894e2ab4c1774b312e15179c2fb3435bc8f3ac360437a9ca4f7",
-    "data/operating/cash-checks.csv": "10510d6792f42b4aa7524fc21edfc49c3168011baccf959498678705e5272d12",
-    "data/operating/cash-checks.jsonl": "debe0b6b5df2d51bc5eda3098881eeac0c34e716a4d978e2ee28de02ab41f7b8",
-    "data/operating/citation.bib": "e4488a8d119e34143c8cab79ba691bf3d07989ecf73c317075430299d6fc0074",
-    "data/operating/events.csv": "a252d65e8c8c3f37f46bb8542cd9445fc764a4daf23b7f20be2b0f072a1d80ff",
-    "data/operating/events.jsonl": "df12ad2777f8cb4c30028c5d2e748110a914d39ebed1983368f5e4f2d1366ad8",
+    "data/operating/README.md": "d34ffe361d3c997bc2558144a074b59d43813a8f3fe8570edb4d1235d890e878",
+    "data/operating/cash-checks.csv": "0e6c863904650adde5b1dcaa23d3823ede6b4df368c7876ea06e74ae45ce9d19",
+    "data/operating/cash-checks.jsonl": "bf2756af33a49f54be5444c289651588f998b2f59962c211c46e37f9e2a6efc3",
+    "data/operating/citation.bib": "c00904e3cf154b602122e1d7f2ee6542816a3a5ba71cf8b72a3f132bcc8f69f6",
+    "data/operating/events.csv": "b747ef930d9b795bbc172e0f9c01f74c0bf491b31443b4f0b2532920489c74aa",
+    "data/operating/events.jsonl": "2ed73468a42dc26f3d6dce552f0af5bc2d582ed0517e1b18c414d28c4c0a2ffe",
     "data/operating/evidence.py": "ce00513e2c3261eae6d32f923e4cecbfe5e67a0f38722e039a6e708d226f3d3e",
-    "data/operating/manifest.json": "f9f832cc6cfcafd20a3873c5fd53e1dd193a44beafeca20c486c3b736ceccb19",
+    "data/operating/manifest.json": "48c6ee4309e02942b34ceb128631c0c9d807947ef4b28fce9ff935c08de199f8",
     "data/operating/product-terms.csv": "e35b2ba5f1a531c1490795908bd63edefb0f7423ae600fd0e3cf0948c29806fb",
     "data/operating/product-terms.jsonl": "5db1371d805d6101412752bf1ae4ec2e9030a349511fb1ce4adc59cca96be747",
-    "data/operating/sources.csv": "5e7b1dfe37ae7f049b674dce70d4832036958f92ec5349577c42fc8323e0237f",
-    "data/operating/sources.jsonl": "1b2696ab5197af4b65231608d375001668f78fdb287dc2f8b3211e1c0080a1de",
-    "data/operating/summary.json": "b38fe6fe323a3d520ead20d59e6818e724f5d9c0b624cf11c32bfe01512832df"
+    "data/operating/sources.csv": "2a73793032545fa7f8bd7121a348d6b5098709a8d4707c0c482fa600062372cc",
+    "data/operating/sources.jsonl": "82df6097d6199afb2d78cee1968ae22045bd7ac26d91d7361f64714dc2a9ef0d",
+    "data/operating/summary.json": "c6afb9cd5f2dc52deb49e0388add6092520d1c6de5f1bbcdb801da6069191abd"
   },
   "computeRelease": "v1.1.0"
 }
