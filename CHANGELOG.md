@@ -1,5 +1,10 @@
 # 0.2.6 — 2026-12-03
 
+## 0.2.8 — 2026-12-05
+
+The global evidence snapshot includes Amazon’s convertible debt closing and the issuer’s estimate of proceeds before expenses. Earlier cutoffs preserve the earlier evidence.
+
+
 ## 0.2.7 — 2026-12-03
 
 Pin operating evidence v0.1.3 with Salesforce quarterly usage and the consolidated cash reconciliation. Prior tags retain their original inputs.

@@ -1,6 +1,6 @@
 {
   "example": "scope-comparability",
-  "packageVersion": "0.2.7",
+  "packageVersion": "0.2.8",
   "proposedClaim": "Agentforce ARR above USD 1.5 billion proves comparable organic growth.",
   "assessment": "UNKNOWN",
   "reason": "The issuer states that this quarter's ARR scope includes AI offerings, Slackbot and Headless 360.",
@@ -35,7 +35,7 @@
     "source_published_date": "2026-08-26",
     "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000187/crm-q2fy27xexhibit991.htm"
   },
-  "packetSha256": "ae0fb6a2d1480139cf94d36cf903a99ae04d5f86f1dc669763e6d8cce9401f53",
+  "packetSha256": "e0ea6ac6aa5f42b100ea7027636ba7ffc618f59e50b2e2f7b123a7ac543929eb",
   "replayVerified": true,
   "limits": [
     "Dataset admission is not first-public availability.",
