@@ -6,14 +6,14 @@ Check a financial claim's source, cutoff and cash arithmetic. The server runs lo
 
 ## Run
 
-Requires Node.js 22 or newer. Download the `.mcpb` file and `SHA256SUMS` from the [versioned GitHub Release](https://github.com/AhaSignals/evidence-mcp/releases/tag/v0.2.8). A compatible MCPB host can import the bundle. Host-specific installation and permissions still apply; directory listing does not install a server automatically.
+Requires Node.js 22 or newer. Download the `.mcpb` file and `SHA256SUMS` from the [versioned GitHub Release](https://github.com/AhaSignals/evidence-mcp/releases/tag/v0.2.9). A compatible MCPB host can import the bundle. Host-specific installation and permissions still apply; directory listing does not install a server automatically.
 
 Alternatively clone this repository and pin the release tag. No npm account or dependency installation is required:
 
 ```sh
 git clone https://github.com/AhaSignals/evidence-mcp.git
 cd evidence-mcp
-git checkout v0.2.8
+git checkout v0.2.9
 ```
 
 Then run:
@@ -99,3 +99,5 @@ Version 0.2.6 adds Marvell and Credo’s October-quarter filings. Marvell report
 Version 0.2.7 links Salesforce’s original and revised July work-unit counts. The October quarter uses the revised July comparator. The separate cash check uses Salesforce’s consolidated quarterly cash flow statement.
 
 Version 0.2.8 records the principal and estimated proceeds of Amazon’s December 4 convertible-note issuance. Cash collected from AI customers remains unknown.
+
+Version 0.2.9 records the purchase minimums in Applied Optoelectronics’ supply agreement and the term and first-phase plans for Vistra’s Bryant Ranch power project. Customer payments under both agreements remain unknown.

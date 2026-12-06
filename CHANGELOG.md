@@ -1,5 +1,10 @@
 # 0.2.6 — 2026-12-03
 
+## 0.2.9 — 2026-12-06
+
+Applied Optoelectronics disclosed purchase minimums for two product lines and a planned qualification expense. Vistra disclosed a power agreement term, planned generating capacity and an investment estimate shared by three project partners. Both companies’ collections under the agreements remain unknown.
+
+
 ## 0.2.8 — 2026-12-05
 
 The global evidence snapshot includes Amazon’s convertible debt closing and the issuer’s estimate of proceeds before expenses. Earlier cutoffs preserve the earlier evidence.
